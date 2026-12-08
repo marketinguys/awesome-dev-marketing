@@ -27,6 +27,7 @@
 
 * **[Dev.to](https://dev.to/)** - Community for developers to share articles and tutorials.
 * **[Hashnode](https://hashnode.com/)** - Blogging platform aimed at developer audiences.
+* **[daily.dev](https://daily.dev/)** - Developer news feed where developers discover articles and tools; [daily.dev Ads](https://business.daily.dev/) offers native placements targeted by tech stack and seniority.
 * **[Medium (Tech Publications)](https://medium.com/)** - Home to many developer-focused publications.
 * **[GitHub Discussions](https://docs.github.com/en/discussions)** - Embed discussion boards directly into GitHub repos.
 * **[Blogging for Dev Marketing (PostHog)](https://posthog.com/blog/developer-marketing)** - Case study on writing content for technical users.
