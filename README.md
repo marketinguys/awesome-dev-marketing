@@ -74,6 +74,7 @@
 * **[Amplitude](https://amplitude.com/)** - In-depth product analytics.
 * **[Canny](https://canny.io/)** - Feedback collection and public roadmaps.
 * **[Sleekplan](https://sleekplan.com/)** - In-product feedback and changelogs.
+* **[Wildcard](https://trywildcard.ai/)** - Identifies the humans and AI agents visiting developer docs and marketing pages, and shows which pages they view.
 
 ## Newsletters and Blogs
 
