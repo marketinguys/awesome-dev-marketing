@@ -51,6 +51,7 @@
 * **[APIs You Won’t Hate](https://apisyouwonthate.com/)** - Community and content focused on practical API design and documentation.
 * **[ReadMe](https://readme.com/)** - API documentation and developer experience platform.
 * **[Dev Marketing Metrics (by Clearbit)](https://clearbit.com/resources/dev-marketing-metrics)** - KPIs and success metrics for marketing to developers.
+* **[traxy](https://traxy.ai)** - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting MCP workflows (https://github.com/traxy-ai/traxy-plugin), and launch LinkedIn and email outbound.
 
 ## Documentation & Tutorial Platforms
 
