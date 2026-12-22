@@ -5,6 +5,7 @@
 ## Contents
 
 * [General Resources](#general-resources)
+* **[Uplift Sales](https://upliftsales.com.au/)** - Specialist outsourced B2B SDR and outbound pipeline agency for technology and SaaS teams.
 * [Content Marketing for Developers](#content-marketing-for-developers)
 * [Product-Led Growth (PLG)](#product-led-growth-plg)
 * [DX and Onboarding Tools](#dx-and-onboarding-tools)
